@@ -1,5 +1,6 @@
 # Student Management System
 
+[![CI](https://github.com/RiteshWebWizard/student-management-system/actions/workflows/ci.yml/badge.svg)](https://github.com/RiteshWebWizard/student-management-system/actions/workflows/ci.yml)
 [![Spring Boot](https://img.shields.io/badge/Spring_Boot-3.5-6DB33F?logo=springboot&logoColor=white)](https://spring.io/projects/spring-boot)
 [![React](https://img.shields.io/badge/React-19-61DAFB?logo=react&logoColor=black)](https://react.dev)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5-3178C6?logo=typescript&logoColor=white)](https://www.typescriptlang.org)
