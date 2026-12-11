@@ -1,0 +1,39 @@
+# Java / Maven
+backend/target/
+*.class
+*.log
+
+# Local databases (H2 file mode)
+backend/data/
+*.mv.db
+*.trace.db
+
+# Environment secrets
+.env
+.env.local
+*.env.local
+application-local.yml
+application-local.properties
+
+# Node
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+coverage/
+*.local
+
+# IDE
+.idea/
+.vscode/
+*.iml
+*.iws
+.classpath
+.project
+.settings/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Test output
+surefire-reports/
